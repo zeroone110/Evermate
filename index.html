@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evermate.id | Katalog Fashion & Kecantikan</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#beranda" class="logo"><img src="images/logo.png" alt="Evermate.id"></a>
+  <button class="burger icon-btn" id="burger" aria-label="Buka menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav class="menu" id="menu">
+    <a href="#beranda" class="link active">Beranda</a>
+    <div class="drop">
+      <button class="link" id="dropBtn" aria-expanded="false">Kategori <i class="fa-solid fa-chevron-down"></i></button>
+      <div class="drop-list">
+        <a href="#makeup">Make Up</a><a href="#skincare">Skincare</a>
+        <a href="#outfit-wanita">Outfit Wanita</a><a href="#outfit-pria">Outfit Pria</a>
+      </div>
+    </div>
+    <a href="#tentang" class="link">Tentang Kami</a>
+    <a href="#bantuan" class="link">Bantuan</a>
+  </nav>
+  <label class="search"><i class="fa-solid fa-magnifying-glass"></i>
+    <input type="search" id="search" placeholder="Cari produk favoritmu..." aria-label="Cari produk"></label>
+  <div class="account">
+    <button class="icon-btn" id="accBtn" aria-label="Akun" aria-expanded="false"><i class="fa-regular fa-user"></i></button>
+    <div class="acc-box" id="accBox"><strong>Hai, kamu!</strong><p>Belanja tanpa daftar akun di sini. Pesananmu diurus lewat akun Shopee.</p>
+      <a href="https://shopee.co.id/buyer/login" target="_blank" rel="noopener noreferrer">Masuk ke Shopee</a></div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+  <div class="hero-text">
+    <h1>Belanja lebih mudah,<br>lebih stylish di <span>evermate.id!</span></h1>
+    <p>Produk pilihan, harga terbaik, untuk kamu ♡</p>
+    <a href="#kategori" class="btn">Mulai Belanja <i class="fa-solid fa-chevron-right"></i></a>
+  </div>
+  <img class="hero-art" src="images/banner.png" alt="Tas belanja berlogo E">
+</section>
+
+<section class="cats" id="kategori">
+  <a href="#makeup" class="cat blue">
+    <h3>Make Up</h3>
+    <p>Tampil lebih percaya diri dengan koleksi makeup terbaik!</p>
+    <i class="fa-solid fa-arrow-right"></i>
+    <img src="images/makeup/makeup.jpg" alt="">
+  </a>
+  <a href="#skincare" class="cat cream">
+    <h3>Skincare</h3>
+    <p>Rawat kulitmu dengan produk skincare pilihan!</p>
+    <i class="fa-solid fa-arrow-right"></i>
+    <img src="images/skincare/skincare.jpg" alt="">
+  </a>
+  <a href="#outfit-wanita" class="cat lav">
+    <h3>Outfit Wanita</h3>
+    <p>Lengkapi gayamu dengan outfit kekinian!</p>
+    <i class="fa-solid fa-arrow-right"></i>
+    <img src="images/outfit-wanita/cewe.jpg" alt="">
+  </a>
+  <a href="#outfit-pria" class="cat blue">
+    <h3>Outfit Pria</h3>
+    <p>Tampil keren setiap hari!</p>
+    <i class="fa-solid fa-arrow-right"></i>
+    <img src="images/outfit-pria/cowo.jpg" alt="">
+  </a>
+</section>
+
+<p class="empty" id="empty" hidden>Belum ketemu. Coba kata lain, misalnya “serum” atau “jaket”.</p>
+<div id="catalog"></div>
+
+<section class="about" id="tentang">
+  <img src="images/banner.png" alt="">
+  <div><h2>Tentang Kami</h2>
+  <p>Evermate.id hadir untuk membantu kamu menemukan berbagai produk pilihan mulai dari makeup, skincare, hingga fashion pria dan wanita. Kami menghadirkan rekomendasi produk menarik dengan akses pembelian yang mudah dan praktis melalui Shopee.</p></div>
+</section>
+
+<section class="faq" id="bantuan">
+  <h2>Ada yang bisa dibantu?</h2>
+  <details name="faq">
+    <summary>Bagaimana cara membeli produk?</summary>
+    <p>Pilih produk, klik “Lihat Produk di Shopee”, lalu selesaikan pesananmu di Shopee.</p>
+  </details>
+  <details name="faq">
+    <summary>Apakah transaksi dilakukan melalui Shopee?</summary>
+    <p>Ya. Semua pembayaran dan pengiriman diproses di Shopee. Website ini hanya katalog.</p>
+  </details>
+  <details name="faq">
+    <summary>Bagaimana cara melihat detail produk?</summary>
+    <p>Klik tombol pada kartu produk. Foto, varian, ukuran, dan ulasan ada di halaman Shopee.</p>
+  </details>
+  <details name="faq">
+    <summary>Apakah link produk langsung menuju Shopee?</summary>
+    <p>Ya, setiap produk punya link sendiri yang terbuka di tab baru.</p>
+  </details>
+</section>
+</main>
+
+<footer>
+  <div><img src="images/logo.png" alt="Evermate.id"><p>Temukan produk favoritmu dan lengkapi gaya hidupmu bersama Evermate.id.</p></div>
+  <div class="social">
+    <a data-social="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a data-social="tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+    <a data-social="shopee" aria-label="Shopee"><svg width="18" height="18" fill="currentColor" aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M15.9414 17.9633c.229-1.879-.981-3.077-4.1758-4.0969-1.548-.528-2.277-1.22-2.26-2.1719.065-1.056 1.048-1.825 2.352-1.85a5.2898 5.2898 0 0 1 2.8838.89c.116.072.197.06.263-.039.09-.145.315-.494.39-.62.051-.081.061-.187-.068-.281-.185-.1369-.704-.4149-.983-.5319a6.4697 6.4697 0 0 0-2.5118-.514c-1.909.008-3.4129 1.215-3.5389 2.826-.082 1.1629.494 2.1078 1.73 2.8278.262.152 1.6799.716 2.2438.892 1.774.552 2.695 1.5419 2.478 2.6969-.197 1.047-1.299 1.7239-2.818 1.7439-1.2039-.046-2.2878-.537-3.1278-1.19l-.141-.11c-.104-.08-.218-.075-.287.03-.05.077-.376.547-.458.67-.077.108-.035.168.045.234.35.293.817.613 1.134.775a6.7097 6.7097 0 0 0 2.8289.727 4.9048 4.9048 0 0 0 2.0759-.354c1.095-.465 1.8029-1.394 1.9449-2.554zM11.9986 1.4009c-2.068 0-3.7539 1.95-3.8329 4.3899h7.6657c-.08-2.44-1.765-4.3899-3.8328-4.3899zm7.8516 22.5981-.08.001-15.7843-.002c-1.074-.04-1.863-.91-1.971-1.991l-.01-.195L1.298 6.2858a.459.459 0 0 1 .45-.494h4.9748C6.8448 2.568 9.1607 0 11.9996 0c2.8388 0 5.1537 2.5689 5.2757 5.7898h4.9678a.459.459 0 0 1 .458.483l-.773 15.5883-.007.131c-.094 1.094-.979 1.9769-2.0709 2.0059z"/></svg></a>
+    <a data-social="whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+  <small>© 2026 Evermate.id. All Rights Reserved.</small>
+</footer>
+<script src="js/products.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
